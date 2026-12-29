@@ -1,0 +1,179 @@
+{% set works.hobby = [
+    {
+        "title": "Washman AI",
+        "image": "./static/works/hobby/washman_ai.png",
+        "image_alt": "Washman AI",
+        "summary": "A demo AI assistant for Walton washing machines that uses RAG and LLMs to answer questions and troubleshoot.",
+        "tags": ["Python", "Agentic AI", "RAG", "FastAPI", "ChromaDB", "Hugging Face"],
+        "overview": "Washman AI is a web-based agentic AI assistant for Walton washing machines. It
+            combines Retrieval-Augmented Generation (RAG) with autonomous agent capabilities
+            to answer user questions, troubleshoot problems and give usage advice through an
+            interactive web interface.",
+        "how_it_works": "- Agentic RAG: autonomous agents combined with vector-based document retrieval for context-aware answers.
+            - Document processing: extracts and analyses information from washing machine manuals and guides (TXT files).
+            - Vector search: embeddings stored in ChromaDB for fast retrieval.
+            - AI agent: built with Smolagents and Hugging Face LLMs for autonomous tasks and natural-language answers.
+            - Web interface: a FastAPI web app with speech-to-text input and streaming responses using Server-Sent Events.",
+        "credits": "A demonstration project, developed mainly with the help of ChatGPT for the backend, frontend and images, with manual fine-tuning. The frontend layout is inspired by a page from Bob Ziroll's React course. Released under the MIT license.",
+        "links": [
+            {
+                "label": "View source on GitHub →",
+                "href": "https://github.com/nahidmubin/Washman_AI"
+            }
+        ]
+    },
+    {
+        "title": "Siemens NX File Renaming",
+        "image": "./static/works/hobby/nx_rename.png",
+        "image_alt": "Siemens NX File Renaming",
+        "summary": "A Python tool that renames Siemens NX files from Windows while keeping linked assemblies and drawings up to date.",
+        "tags": ["Siemens NX", "Python", "Automation", "Windows"],
+        "overview": "If an NX file is renamed from Windows, the links between it and its assemblies and
+            drawings break. In SolidWorks this is easy: you rename the file from its context
+            menu and every linked file updates. NX File Renamer brings the same convenience to
+            Siemens NX. It renames an NX part file outside of NX and keeps the linked
+            assemblies and drawings updated.",
+        "how_it_works": "- Browse for the NX file, type a new name and press OK. The linked assemblies and drawings load the renamed file.
+            - Optionally add a \"Rename NX File\" entry to the Windows right-click menu for NX part files, through a small registry change.
+            - The NX file and its related assembly and drawing files must be in the same folder. This keeps the process simple and fast.
+            - Available as a ready-to-run .exe, or build your own from the Python source with PyInstaller.",
+        "credits": "Written in Python, with the GUI designed with the help of Google Bard (now Gemini) and ChatGPT. The program automates the steps described in Hakan Sonmezler's blog post \"Renaming components outside of NX\", and the owner of NX Journaling gave key early advice on the project layout.",
+        "links": [
+            {
+                "label": "View source on GitHub →",
+                "href": "https://github.com/nahidmubin/Siemens_NX_File_Renamer"
+            },
+            {
+                "label": "Video tutorial →",
+                "href": "https://youtu.be/Pex-1GbgwTs"
+            }
+        ]
+    },
+    {
+        "title": "Siemens NX Isolate Body",
+        "image": "./static/works/hobby/nx_isolate.png",
+        "image_alt": "Siemens NX Isolate Body",
+        "summary": "Adds the missing Isolate command to Siemens NX, built in Python with the NXOpen API.",
+        "tags": ["Siemens NX", "Python", "NXOpen API", "Automation"],
+        "overview": "Anyone who comes from SolidWorks knows how simple and useful the Isolate command
+            is. Siemens NX has no Isolate command, and the usual workaround, layers, is slow
+            and tedious. So I built an Isolate Body command for NX with Python and the NXOpen
+            API, to make modeling faster.
+
+            There are very few resources for the NXOpen Python API, and I was new to both
+            Python and NXOpen, so it took a lot of trial and error before it worked.",
+        "how_it_works": "- Select a feature, face, edge or body, then run the \"Isolate Body\" command (or press its shortcut key). The intended bodies are isolated.
+            - Run the command again to end the isolation.
+            - Setup on Windows: copy the program folder to the C drive, add its path to NX's custom_dirs.dat file, then create a user command in NX that points to Isolate Body.py. A shortcut key is optional but recommended.
+            - This is version 1.0.0, the initial release, so it may have bugs and limitations. Feedback is welcome.",
+        "credits": "Thanks to the owner of nxjournaling.com, who also helps people on the eng-tips.com Siemens NX forum under the name \"Cowski\" for his suggestions.",
+        "links": [
+            {
+                "label": "View source on GitHub →",
+                "href": "https://github.com/nahidmubin/Siemens_NX_Isolate_Body"
+            },
+            {
+                "label": "Installation video →",
+                "href": "https://www.youtube.com/watch?v=A8DNRimhI_w"
+            }
+        ]
+    },
+    {
+        "title": "Zakaat BD Web App",
+        "image": "./static/works/hobby/zakaat_bd.jpg",
+        "image_alt": "Zakaat BD Web App",
+        "summary": "A Django web app that estimates Zakaat for Bangladesh using gold and silver prices retrieved from BAJUS.",
+        "tags": ["Python", "Django", "HTMX", "Bootstrap"],
+        "overview": "Zakaat BD is a hobby project that estimates Zakaat for people living in
+            Bangladesh. It retrieves gold and silver prices from the Bangladesh Jewellers
+            Association (BAJUS), then calculates the relevant nisab thresholds and the value
+            of gold and silver assets without requiring users to look up those prices
+            themselves.",
+        "how_it_works": "- Fetches current gold and silver prices from the BAJUS website.
+            - Estimates selling prices at 20% below buying prices, following the project's stated pricing assumption for Bangladesh.
+            - Extrapolates 24K prices from the published 22K prices and uses 11.664 grams as one vori.
+            - Uses nisab thresholds of 85 grams of pure gold (20 mithqaal) and 595 grams of pure silver (200 dirham), and calculates Zakaat at 2.5% of zakaatable assets.",
+        "important_notes": "This estimate is intended for Bangladesh and is not applicable to people living outside the country. Price and threshold assumptions affect the result, so use the website for a rough estimate only and consult a qualified scholar or expert for a final calculation. The thresholds used here follow the cited IslamQA references; Mufti Yusuf Sultan discusses alternative thresholds of 87.48 grams for gold and 612.36 grams for silver.",
+        "links": [
+            {
+                "label": "View source on GitHub →",
+                "href": "https://github.com/nahidmubin/Zakaat_BD_Webapp"
+            },
+            {
+                "label": "Visit live website →",
+                "href": "https://zakaatbd.onrender.com"
+            }
+        ]
+    },
+    {
+        "title": "Bangladeshi Currency Classification",
+        "image": "./static/works/hobby/bd_currency_classifier.png",
+        "image_alt": "Bangladeshi Currency Classification",
+        "summary": "A deep-learning project exploring transfer learning and regularization to classify Bangladeshi currency.",
+        "tags": ["Deep learning", "Transfer learning", "Batch normalization", "Dropout"],
+        "overview": "I trained a deep-learning model to classify Bangladeshi currency as a learning
+            project. My first attempts had poor accuracy and showed high variance from
+            overfitting. After studying Andrew Ng's lessons on hyperparameter tuning, I tried
+            a pre-trained model along with batch normalization and dropout.
+
+            Batch normalization made a major difference in my experiments: validation accuracy
+            was around 78% without it and reached 96.88% in the final setup. I still observed
+            a generalization gap and did not reach human-level performance, so there is room
+            to improve.",
+        "results": [
+            "Training accuracy: 99.88%",
+            "Validation accuracy: 96.88%",
+            "Test accuracy: 96.1%"
+        ],
+        "links": [
+            {
+                "label": "View notebook on Kaggle →",
+                "href": "https://www.kaggle.com/code/nahidmubin/bangladeshi-currency-classification"
+            }
+        ]
+    },
+    {
+        "title": "Brain Tumor Classification",
+        "image": "./static/works/hobby/brain_tumor_classification.png",
+        "image_alt": "Brain Tumor Classification",
+        "summary": "An educational deep-learning experiment classifying MRI scans from a brain tumor dataset.",
+        "tags": ["Deep learning", "MRI images", "Image classification"],
+        "overview": "As a learning exercise, I trained a deep-learning model to classify brain MRI
+            scans from a brain tumor dataset. The project let me explore image classification
+            and evaluate model performance across training, validation and test data.",
+        "warning": "Educational project only:\n\n this model is not validated for medical use and must not be used to diagnose or guide healthcare decisions.",
+        "results": [
+            "Training accuracy: 99.71%",
+            "Validation accuracy: 93.75%",
+            "Test accuracy: 95.77%"
+        ],
+        "links": [
+            {
+                "label": "View notebook on Kaggle →",
+                "href": "https://www.kaggle.com/code/nahidmubin/brain-tumor-classification"
+            }
+        ]
+    },
+    {
+        "title": "Handwritten Digit Recognition",
+        "image": "./static/works/hobby/hwd_recognition.png",
+        "image_alt": "Handwritten Digit Recognition",
+        "summary": "A classic machine-learning “Hello World” project, with a neural network built from scratch using NumPy.",
+        "tags": ["Python", "NumPy", "Neural networks"],
+        "overview": "Handwritten digit recognition is often called the “Hello World” of machine
+            learning. Although a model like this can be built in just a few lines with
+            TensorFlow, I followed a video tutorial and implemented the neural network from
+            scratch with NumPy, repeating the process several times to understand how the
+            computations work under the hood.
+
+            This project helped me see the power of matrix operations in neural networks—math
+            I used to dislike in college. There is still a lot for me to understand, but
+            building the network this way made the concepts more tangible.",
+        "links": [
+            {
+                "label": "View notebook on GitHub →",
+                "href": "https://github.com/nahidmubin/handwritten_digit_recognition"
+            }
+        ]
+    }
+] %}

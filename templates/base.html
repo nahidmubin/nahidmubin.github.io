@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Nahid Mubin: Mechanical Design Engineer, Python and Rust enthusiast." />
+  <meta name="theme-color" content="#FBFCF9" />
+  <title>{% block title %}Nahid Mubin{% endblock %}</title>
+  <link rel="icon" type="image/x-icon" href="./static/images/favicon.png">
+
+  <link rel="stylesheet" href="./static/css/fonts.css" />
+  <link rel="stylesheet" href="./static/css/tailwind.css" />
+  <link rel="stylesheet" href="./static/css/style.css" />
+
+  <script src="./static/js/htmx.min.js" integrity="sha384-2OatzQy1H+Zd/IIrjr1TcuDGqLXeHhbooAyJY1KdQMKnr4LZ22k31GBLdYKHmVjg"></script>
+</head>
+
+<body class="bg-paper text-ink antialiased">
+  <div class="min-h-screen flex flex-col">
+    {% include "components/navbar.html" %}
+
+    <main class="flex-1">
+      {% block content %}{% endblock %}
+    </main>
+
+    {% include "components/footer.html" %}
+  </div>
+
+  <script src="./static/js/typed.umd.js"></script>
+  <script id="typejs" hx-swap-oob="true"></script>
+  <script src="./static/js/main.js"></script>
+  <script src="./static/js/works.js"></script>
+</body>
+
+</html>

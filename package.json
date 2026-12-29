@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./static/css/tailwind.css -o ./docs/static/css/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.13",
+    "htmx.org": "^2.0.11",
+    "tailwindcss": "^4.1.13",
+    "typed.js": "^2.1.0"
+  }
+}

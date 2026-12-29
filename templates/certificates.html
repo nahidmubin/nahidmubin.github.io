@@ -1,0 +1,24 @@
+{% set certificate_data = namespace() %}
+{% include "data/certificates_data.html" %}
+<!-- Certificate rendering: use the shared card macro and detail data. -->
+{% from "macros/certificates_card.html" import certificates_card %}
+<section id="content" hx-swap-oob="true" class="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-14">
+    <h1 class="text-3xl sm:text-5xl font-extrabold text-center">Earned <span class="text-amber-500">Credentials</span></h1>
+    <p class="mt-3 text-center text-ink/70">Courses I have completed in computer science, programming, machine learning, philosophy and Islamic studies. Select a card for details.</p>
+
+    <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {% for item in certificate_data.items %}
+        {{ certificates_card(item) }}
+        {% endfor %}
+    </div>
+
+    <dialog id="work-dialog" class="work-dialog" aria-label="Certificate details">
+        <button type="button" data-dialog-close aria-label="Close details"
+            class="absolute right-3 top-3 z-10 inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-white/90 text-ink shadow hover:bg-white">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+        </button>
+        <div id="work-dialog-body"></div>
+    </dialog>
+</section>

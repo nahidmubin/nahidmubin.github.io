@@ -1,0 +1,57 @@
+{% macro certificates_card(item) -%}
+<article data-work-card class="group relative flex flex-col overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-sm hover:-translate-y-1 hover:shadow-lg transition">
+    <button type="button" data-work aria-label="{{ item.aria_label }}"
+        class="absolute inset-0 z-10 cursor-pointer rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600"></button>
+    <div class="aspect-4/3 bg-teal-50 p-2">
+        <img src="{{ item.image }}" alt="{{ item.image_alt }}" loading="lazy" class="h-full w-full object-contain" />
+    </div>
+    <div class="flex flex-1 flex-col gap-1 border-t-4 border-teal-500 px-5 py-4">
+        <p class="text-xs font-bold uppercase tracking-wide text-amber-500">{{ item.eyebrow }}</p>
+        <h2 class="text-lg font-bold">{{ item.title }}</h2>
+        {% if item.summary is defined and item.summary %}
+        <p class="text-sm text-ink/70">{{ item.summary }}</p>
+        {% endif %}
+        <span class="mt-auto pt-2 text-sm font-semibold text-teal-700">View details &rarr;</span>
+    </div>
+    <div class="hidden" data-work-detail>
+        <div class="bg-teal-50 p-3">
+            <img src="{{ item.image }}" alt="{{ item.image_alt }}" class="max-h-96 w-full object-contain" />
+        </div>
+        <div class="p-6 sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-wide text-amber-500">{{ item.eyebrow }}</p>
+            <h3 class="mt-1 text-2xl sm:text-3xl font-extrabold">{{ item.title }}</h3>
+            {% if item.description is defined and item.description %}
+            <p class="mt-4 leading-relaxed">{{ item.description }}</p>
+            {% endif %}
+            <dl class="mt-6 grid gap-4 sm:grid-cols-2">
+                {% if item.issued_by is defined and item.issued_by %}
+                <div>
+                    <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Issued by</dt>
+                    <dd class="mt-1 font-semibold">{{ item.issued_by }}</dd>
+                </div>
+                {% endif %}
+                {% if item.awarded is defined and item.awarded %}
+                <div>
+                    <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Awarded</dt>
+                    <dd class="mt-1 font-semibold">{{ item.awarded }}</dd>
+                </div>
+                {% endif %}
+                {% if item.instructor is defined and item.instructor %}
+                <div>
+                    <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Instructor</dt>
+                    <dd class="mt-1 font-semibold">{{ item.instructor }}</dd>
+                </div>
+                {% endif %}
+            </dl>
+            {% if item.verification_link is defined and item.verification_link %}
+            <div class="mt-6">
+                <a href="{{ item.verification_link }}" target="_blank" rel="noopener"
+                    class="inline-flex items-center gap-2 rounded-full bg-teal-600 px-5 py-2 text-sm font-semibold text-white hover:bg-teal-700 transition-colors">
+                    Verify certificate
+                </a>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</article>
+{%- endmacro %}

@@ -1,0 +1,108 @@
+<section id="content" hx-swap-oob="true" class="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-14">
+    <header class="text-center">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-amber-500">Works &middot; Academic</p>
+        <h1 class="mt-2 text-3xl sm:text-5xl font-extrabold">My <span class="text-amber-500">Publications</span></h1>
+        <span class="mx-auto mt-4 block h-1 w-16 rounded-full bg-amber-500" aria-hidden="true"></span>
+        <p class="mx-auto mt-4 max-w-2xl text-ink/70">Papers and preprints from my work.</p>
+    </header>
+
+    <div class="mt-10 grid grid-cols-1 gap-8">
+        <article class="overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-sm">
+            <div class="grid md:grid-cols-5">
+
+                <div class="md:col-span-2 bg-teal-50 overflow-hidden max-h-86 flex justify-center items-center">
+                    <img src="./static/works/academic/mechanical_flow_controller.png" alt="The water level limiter that the paper is about: the limiter, the water level board and the washing machine body"
+                        loading="lazy" class="h-full w-full object-contain" />
+                </div>
+
+                <div class="md:col-span-3 p-6 sm:p-8 flex flex-col">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="rounded-full bg-amber-500 px-3 py-0.5 text-xs font-bold text-white">Preprint</span>
+                        <p class="text-xs font-bold uppercase tracking-wide text-amber-500">ResearchGate</p>
+                    </div>
+                    <h2 class="mt-2 text-xl sm:text-2xl font-extrabold">Mechanical water flow controller for semi-automatic washing machine</h2>
+
+                    <dl class="mt-5 grid gap-4 sm:grid-cols-2">
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Uploaded</dt>
+                            <dd class="mt-1 font-semibold">December 2023</dd>
+                        </div>
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Status</dt>
+                            <dd class="mt-1 font-semibold">Preprint, not submitted to a journal</dd>
+                        </div>
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Related project</dt>
+                            <dd class="mt-1 font-semibold">Water Level Limiter</dd>
+                        </div>
+                    </dl>
+
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <a href="https://www.researchgate.net/publication/376358312_Mechanical_water_flow_controller_for_semi-automatic_washing_machine" target="_blank" rel="noopener"
+                            class="inline-flex items-center gap-2 rounded-full bg-teal-600 px-5 py-2 text-sm font-semibold text-white hover:bg-teal-700 transition-colors">
+                            Read on ResearchGate &rarr;
+                        </a>
+                        <button type="button" data-page="works-professional" hx-get="./works_professional.html" hx-swap="none"
+                            class="cursor-pointer inline-flex items-center gap-2 rounded-full border-2 border-teal-600 px-5 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-100 transition-colors">
+                            See the project &rarr;
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid gap-8 border-t border-ink/10 p-6 sm:p-8 lg:grid-cols-2">
+
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wide text-ink/60">Abstract</h3>
+                    <p class="mt-2 leading-relaxed text-ink/80">
+                        In a twin-tub or single-tub semi-automatic washing machine, the water has to be stopped by hand once the desired level
+                        is reached. Otherwise it overflows and runs out through the drain pipe as waste. This work describes the design and
+                        prototyping of a mechanical water flow controller that stops the incoming water automatically when it reaches a
+                        pre-selected height.
+                    </p>
+
+                    <h3 class="mt-6 text-sm font-bold uppercase tracking-wide text-ink/60">Keywords</h3>
+                    <ul class="mt-2 flex flex-wrap gap-2">
+                        <li class="rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">Semi-automatic washing machine</li>
+                        <li class="rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">Twin tub</li>
+                        <li class="rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">Mechanical system</li>
+                        <li class="rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">Water saving</li>
+                        <li class="rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">Valve</li>
+                        <li class="rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">Design</li>
+                        <li class="rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">Prototype</li>
+                        <li class="rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">Flow control</li>
+                    </ul>
+
+                    <h3 class="mt-6 text-sm font-bold uppercase tracking-wide text-ink/60">Prototype and testing</h3>
+                    <p class="mt-2 leading-relaxed text-ink/80">
+                        A working prototype was built and tested in a semi-automatic washing machine.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wide text-ink/60">The idea</h3>
+                    <p class="mt-2 leading-relaxed text-ink/80">
+                        The controller is based on the mechanism of a solenoid valve. A float takes the place of the solenoid, so the valve
+                        closes by itself when the rising water lifts the float.
+                    </p>
+
+                    <h3 class="mt-6 text-sm font-bold uppercase tracking-wide text-ink/60">Results</h3>
+                    <p class="mt-2 leading-relaxed text-ink/80">
+                        In testing, the prototype stopped the incoming water at the selected height at different water levels.
+                    </p>
+
+                    <h3 class="mt-6 text-sm font-bold uppercase tracking-wide text-ink/60">Conclusion</h3>
+                    <p class="mt-2 leading-relaxed text-ink/80">
+                        The paper concludes that the controller can prevent wasted water, energy and money, and that it could be improved
+                        further, for example by using a weighted plunger instead of a spring.
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-ink/10 bg-teal-50 px-6 py-4 sm:px-8 text-sm text-ink/80">
+                This page is only a short summary. The design, the measurements and the full results are in the paper:
+                <a href="https://www.researchgate.net/publication/376358312_Mechanical_water_flow_controller_for_semi-automatic_washing_machine" target="_blank" rel="noopener"
+                    class="font-semibold text-teal-700 hover:underline">read it on ResearchGate</a>.
+            </div>
+        </article>
+    </div>
+</section>

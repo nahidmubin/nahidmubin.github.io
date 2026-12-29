@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@source "../../templates";
+@source "../js";
+
+@theme {
+  --breakpoint-xs: 30rem;
+  --color-paper: #FBFCF9;
+  --color-ink: #042f2e;
+}

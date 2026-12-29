@@ -1,0 +1,36 @@
+{% macro nav_links(items, mobile=false) -%}
+<ul class="{{ 'mx-auto max-w-6xl flex flex-col p-2' if mobile else 'hidden md:flex h-full items-stretch' }}">
+  {% for item in items %}
+    {% if item.children is defined and item.children %}
+      <li{% if not mobile %} class="nav-dropdown relative flex"{% endif %}>
+        <button type="button"
+          class="{{ 'nav-link w-full text-left rounded-lg px-4 py-3 flex items-center justify-between' if mobile else 'nav-link px-3 inline-flex items-center gap-1' }}"
+          data-nav-group="{{ item.page }}"
+          {% if mobile %}data-mobile-toggle aria-controls="mobile-works-sub"{% else %}aria-haspopup="true"{% endif %}
+          aria-expanded="false">
+          {{ item.label }}
+          <svg class="{{ 'nav-chevron h-4 w-4' if mobile else 'nav-chevron h-3.5 w-3.5' }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+        </button>
+        <ul
+          class="{{ 'hidden pl-4 pb-1' if mobile else 'nav-menu' }}"
+          {% if mobile %}id="mobile-works-sub"{% else %}role="menu" aria-label="{{ item.label }}"{% endif %}>
+          {% for child in item.children %}
+            <li {% if not mobile %}role="none"{% endif %}>
+              <button type="button" {% if not mobile %}role="menuitem" {% endif %}class="nav-sub" data-page="{{ child.page }}" hx-get="./{{ child.path }}" hx-swap="none">
+                <span class="nav-sub-title">{{ child.label }}</span>
+                <span class="nav-sub-desc">{{ child.description }}</span>
+              </button>
+            </li>
+          {% endfor %}
+        </ul>
+      </li>
+    {% else %}
+      <li{% if not mobile %} class="flex"{% endif %}>
+        <button type="button"
+          class="{{ 'nav-link w-full text-left rounded-lg px-4 py-3' if mobile else 'nav-link px-3' }}"
+          data-page="{{ item.page }}" hx-get="./{{ item.path }}" hx-swap="none">{{ item.label }}</button>
+      </li>
+    {% endif %}
+  {% endfor %}
+</ul>
+{%- endmacro %}

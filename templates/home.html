@@ -1,0 +1,115 @@
+<section id="content" hx-swap-oob="true">
+
+    <!-- ===================== Hero ===================== -->
+    <div class="relative overflow-x-clip hero-bg">
+
+        <!-- Pendulums: hang from the navbar and span the full width -->
+        <div class="pointer-events-none absolute inset-x-0 top-0 z-0 h-0" aria-hidden="true">
+
+            <div id="py-pendulum"
+                class="flex flex-col items-center justify-center absolute left-[30%] xs:left-[18%] md:left-[4%] lg:left-[20%] top-0 origin-top transform-[rotate(1deg)] animate-[swing-container-1d_2s_ease-in-out_0.33s_infinite_alternate]">
+                <div id="py-body"
+                    class="flex flex-col items-center justify-center origin-top transform-[rotate(-1deg)] animate-[swing-body-1d_2s_ease-in-out_1s_infinite_alternate]">
+                    <div class="h-6 xs:h-24 sm:h-32 lg:h-24 w-0 border border-teal-950"></div>
+                    <img src="./static/images/python.png" alt="Python logo"
+                        class="w-11 sm:w-14 rounded-full border-2 border-teal-950 shadow-xl" />
+                </div>
+            </div>
+
+            <div id="rs-pendulum"
+                class="flex flex-col items-center justify-center absolute left-[6%] sm:left-[6%] md:left-[16%] lg:left-[43%] top-0 origin-top transform-[rotate(3deg)] animate-[swing-container-3d_3s_ease-in-out_1.33s_infinite_alternate]">
+                <div id="rs-body"
+                    class="flex flex-col items-center justify-center origin-top transform-[rotate(-3deg)] animate-[swing-body-3d_3s_ease-in-out_2s_infinite_alternate]">
+                    <div class="h-24 xs:h-46 sm:h-50 lg:h-48 w-0 border border-teal-950"></div>
+                    <img src="./static/images/rust.jpeg" alt="Rust Ferris"
+                        class="w-11 sm:w-14 rounded-full border-2 border-teal-950 shadow-xl p-1 bg-white" />
+                </div>
+            </div>
+
+            <div id="binary-pendulum"
+                class="flex flex-col items-center justify-center absolute left-[55%] sm:left-[40%] lg:left-[60%] top-0 origin-top transform-[rotate(2deg)] animate-[swing-container-2d_2.5s_ease-in-out_0.83s_infinite_alternate]">
+                <div id="binary-body"
+                    class="flex flex-col items-center justify-center origin-top transform-[rotate(-2deg)] animate-[swing-body-2d_2.5s_ease-in-out_1.5s_infinite_alternate]">
+                    <div class="h-4 sm:h-6 lg:h-28 w-0 border border-teal-950"></div>
+                    <img src="./static/images/bit.jpeg" alt="binary logo"
+                        class="w-11 sm:w-14 rounded-full border-2 border-teal-950 shadow-xl p-1 bg-white" />
+                </div>
+            </div>
+
+            <div id="cad-pendulum"
+                class="flex flex-col items-center justify-center absolute left-[75%] sm:left-[75%] lg:left-[76%] top-0 origin-top transform-[rotate(1deg)] animate-[swing-container-1d_2s_ease-in-out_0.53s_infinite_alternate]">
+                <div id="cad-body"
+                    class="flex flex-col items-center justify-center origin-top transform-[rotate(-1deg)] animate-[swing-body-1d_2s_ease-in-out_1.2s_infinite_alternate]">
+                    <div class="h-10 xs:h-16 sm:h-28 lg:h-12 w-0 border border-teal-950"></div>
+                    <img src="./static/images/engineering.jpeg" alt="Engineering logo"
+                        class="w-11 sm:w-14 rounded-full border-2 border-teal-950 shadow-xl p-1 bg-white" />
+                </div>
+            </div>
+
+            <div id="nx-pendulum"
+                class="flex flex-col items-center justify-center absolute left-[86%] xs:left-[88%] lg:left-[94%] top-0 origin-top transform-[rotate(2deg)] animate-[swing-container-2d_3s_ease-in-out_0.33s_infinite_alternate]">
+                <div id="nx-body"
+                    class="flex flex-col items-center justify-center origin-top transform-[rotate(-2deg)] animate-[swing-body-2d_3s_ease-in-out_1s_infinite_alternate]">
+                    <div class="h-28 xs:h-36 sm:h-40 lg:h-6 w-0 border border-teal-950"></div>
+                    <img src="./static/images/nx.png" alt="Siemens NX logo"
+                        class="w-11 sm:w-14 rounded-full border-2 border-teal-950 shadow-xl p-2 bg-white" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero content (sits above the pendulums) -->
+        <div class="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 py-16 lg:py-32 grid gap-y-8 lg:gap-x-12 lg:gap-y-0 lg:grid-cols-2 content-center items-center lg:min-h-[calc(100svh-64px)]">
+
+            <!-- Left: intro -->
+            <div class="text-center lg:text-left lg:col-start-1 lg:row-start-1 lg:self-end">
+                <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight">
+                    <span class="hero-title font-bold">Salamun `Alayk,<br />I am</span>
+                    <span class="block text-5xl sm:text-6xl lg:text-7xl sm:min-w-xl font-extrabold mt-1">Nahid <span class="text-amber-500">Mubin</span></span>
+                </h1>
+
+                <h2 class="my-6 min-h-8 text-lg sm:text-xl font-semibold text-teal-700">
+                    <span id="typing-element"></span>
+                </h2>
+            </div>
+
+            <!-- Photo: sits between the intro text and the buttons on small screens, on the right on large screens -->
+            <div class="lg:invisible flex flex-col items-center justify-center text-center lg:col-start-2 lg:row-start-1 lg:row-span-2">
+                <img src="./static/images/programmer_main.jpeg" alt="Portrait of Nahid Mubin"
+                    class="size-52 sm:size-72 lg:size-80 object-cover rounded-full shadow-xl border border-teal-950 animate-[float_8s_ease-in-out_infinite]" />
+                <p class="hero-title font-normal italic text-xs mt-6">
+                    Image Courtesy: The Muslim Show
+                </p>
+            </div>
+
+            <!-- Buttons -->
+            <div class="text-center lg:text-left lg:col-start-1 lg:row-start-2 lg:self-start">
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-3 sm:gap-4">
+                    <button type="button" data-page="works-hobby" hx-get="./works_hobby.html" hx-swap="none"
+                        class="cursor-pointer rounded-full bg-teal-600 px-7 py-3 font-semibold text-white shadow-md hover:bg-teal-700 transition-colors">
+                        View My Work
+                    </button>
+                    <button type="button" data-page="about" hx-get="./about_me.html" hx-swap="none"
+                        class="cursor-pointer rounded-full border-2 border-teal-600 bg-white px-7 py-3 font-semibold text-teal-800 hover:bg-teal-100 transition-colors">
+                        Who am I?
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<script id="typejs" hx-swap-oob="true">
+    if (window.typedHero) { window.typedHero.destroy(); }
+    window.typedHero = new Typed("#typing-element", {
+        strings: [
+        "a Mechanical Design Engineer",
+        "a Python Enthusiast",
+        "And a Fan of Rust",
+        ],
+        loop: true,
+        typeSpeed: 50,
+        backSpeed: 25,
+        backDelay: 1000,
+    });
+</script>

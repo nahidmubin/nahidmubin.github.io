@@ -1,0 +1,79 @@
+<!--
+  AWARDS PAGE
+  - Each award is one <article> in the list below. Copy the whole article block to add another award.
+-->
+<section id="content" hx-swap-oob="true" class="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-14">
+    <header class="text-center">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-amber-500">Recognition</p>
+        <h1 class="mt-2 text-3xl sm:text-5xl font-extrabold">My <span class="text-amber-500">Awards</span></h1>
+        <span class="mx-auto mt-4 block h-1 w-16 rounded-full bg-amber-500" aria-hidden="true"></span>
+        <p class="mx-auto mt-4 max-w-2xl text-ink/70">Recognition and awards I have received.</p>
+    </header>
+
+    <div class="mt-10 grid grid-cols-1 gap-8">
+
+        <!-- ===================== AI Creative Award 2025 ===================== -->
+        <article class="overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-sm">
+            <div class="grid md:grid-cols-5">
+
+                <!-- Pictures -->
+                <div class="md:col-span-2 bg-teal-50 p-6 sm:p-8 flex items-center justify-center">
+                    <img src="./static/awards/crest.jpeg" alt="Crest for 1st position in Project (Individual), AI Creative Award 2025, presented by Walton"
+                        loading="lazy" data-zoom
+                        class="max-h-120 w-auto max-w-full rounded-xl object-contain shadow-lg" />
+                </div>
+
+                <!-- Details -->
+                <div class="md:col-span-3 p-6 sm:p-8 flex flex-col">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <p class="text-xs font-bold uppercase tracking-wide text-amber-500">2025 &middot; Walton</p>
+                        <span class="rounded-full bg-amber-500 px-3 py-0.5 text-xs font-bold text-white">1st Position</span>
+                    </div>
+                    <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold">AI Creative Award 2025</h2>
+                    <p class="mt-1 text-sm font-semibold text-teal-700">Project (Individual) category</p>
+
+                    <p class="mt-4 leading-relaxed text-ink/80">
+                        I took part in Walton's AI Creative Award 2025 with my hobby project Washman AI, an AI assistant for Walton washing machines.
+                        The contest had three categories: idea, project (group) and project (individual). I entered the individual project
+                        category and won first position.
+                    </p>
+
+                    <dl class="mt-6 grid gap-4 sm:grid-cols-2">
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Awarded by</dt>
+                            <dd class="mt-1 font-semibold">Walton</dd>
+                        </div>
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Category</dt>
+                            <dd class="mt-1 font-semibold">Project (Individual)</dd>
+                        </div>
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Position</dt>
+                            <dd class="mt-1 font-semibold">1st</dd>
+                        </div>
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Project</dt>
+                            <dd class="mt-1 font-semibold">Washman AI</dd>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <dt class="text-xs font-bold uppercase tracking-wide text-ink/60">Received</dt>
+                            <dd class="mt-1 font-semibold">A crest and a gift card</dd>
+                        </div>
+                    </dl>
+
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <button type="button" data-page="works-hobby" hx-get="./works_hobby.html" hx-swap="none"
+                            class="cursor-pointer inline-flex items-center gap-2 rounded-full bg-teal-600 px-5 py-2 text-sm font-semibold text-white hover:bg-teal-700 transition-colors">
+                            See the project &rarr;
+                        </button>
+                    </div>
+
+                    <img src="./static/awards/gift_card.jpeg" alt="Walton AI Creative Award 2025 gift card board for 1st position in Project (Individual), with the crest"
+                        loading="lazy" data-zoom
+                        class="mt-6 w-full rounded-xl border border-ink/10 object-cover" />
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>

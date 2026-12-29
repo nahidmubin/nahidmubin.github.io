@@ -1,0 +1,28 @@
+{% set works = namespace() %}
+{% include "data/hobby_works_data.html" %}
+{% from "macros/hobby_works_card.html" import hobby_works_card %}
+<section id="content" hx-swap-oob="true" class="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-14">
+    <header class="text-center">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-amber-500">Works &middot; Hobby</p>
+        <h1 class="mt-2 text-3xl sm:text-5xl font-extrabold">Hobby <span class="text-amber-500">Works</span></h1>
+        <span class="mx-auto mt-4 block h-1 w-16 rounded-full bg-amber-500" aria-hidden="true"></span>
+        <p class="mx-auto mt-4 max-w-3xl text-ink/70">Personal projects in computer science: web apps, machine-learning models and Siemens NX utilities. Select a card to see the details.</p>
+        <p class="mt-3 text-sm font-semibold text-teal-700" data-work-count></p>
+    </header>
+
+    <div data-work-grid class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {% for item in works.hobby %}
+        {{ hobby_works_card(item) }}
+        {% endfor %}
+    </div>
+
+    <dialog id="work-dialog" class="work-dialog" aria-label="Work details">
+        <button type="button" data-dialog-close aria-label="Close details"
+            class="absolute right-3 top-3 z-10 inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-white/90 text-ink shadow hover:bg-white">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+        </button>
+        <div id="work-dialog-body"></div>
+    </dialog>
+</section>

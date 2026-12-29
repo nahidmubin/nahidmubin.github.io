@@ -1,0 +1,19 @@
+{% from "macros/work_detail.html" import work_detail %}
+
+{% macro professional_works_card(item) -%}
+<article data-work-card class="group relative flex flex-col overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-sm hover:-translate-y-1 hover:shadow-lg transition">
+    <button type="button" data-work aria-label="View details: {{ item.title }}"
+        class="absolute inset-0 z-10 cursor-pointer rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600"></button>
+    <div class="aspect-11/5 bg-teal-50 overflow-hidden">
+        <img src="{{ item.image }}" alt="{{ item.image_alt }}" loading="lazy"
+            class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+    </div>
+    <div class="flex flex-1 flex-col gap-2 border-t-4 border-teal-500 px-5 py-4">
+        <p class="text-xs font-bold uppercase tracking-wide text-amber-500">Mechanical Design · Professional</p>
+        <h2 class="text-lg font-bold">{{ item.title }}</h2>
+        <p class="text-sm text-ink/70">{{ item.summary }}</p>
+        <span class="mt-auto pt-2 text-sm font-semibold text-teal-700">View details &rarr;</span>
+    </div>
+    {{ work_detail(item, true) }}
+</article>
+{%- endmacro %}

@@ -1,0 +1,24 @@
+{% set navbar_data = namespace() %}
+{% include "data/navbar_data.html" %}
+<!-- Navigation rendering: import the macro used for desktop and mobile menus. -->
+{% from "macros/navigation.html" import nav_links %}
+<header class="sticky top-0 z-50 bg-paper/90 backdrop-blur border-b border-ink/10">
+  <nav class="relative mx-auto max-w-6xl h-16 flex justify-between items-center px-4 sm:px-6">
+    <a href="./index.html" class="flex items-center gap-2 cursor-pointer">
+      <img src="./static/images/favicon.png" alt="Nahid Mubin" class="h-10 w-10 sm:h-11 sm:w-11 rounded-full border-2 border-teal-600" />
+      <span class="text-base sm:text-lg font-bold">Nahid <span class="text-amber-500">Mubin</span></span>
+    </a>
+
+    {{ nav_links(navbar_data.links) }}
+
+    <button id="menu-btn" type="button" class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg border border-ink/15" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+      </svg>
+    </button>
+  </nav>
+
+  <div id="mobile-menu" class="hidden md:hidden border-t border-ink/10 bg-paper">
+    {{ nav_links(navbar_data.links, mobile=true) }}
+  </div>
+</header>

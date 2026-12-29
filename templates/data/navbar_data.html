@@ -1,0 +1,17 @@
+<!-- Edit these navigation dictionaries to change navbar links and labels. -->
+{% set navbar_data.links = [
+  {"page": "home", "path": "home.html", "label": "Home"},
+  {
+    "page": "works",
+    "label": "Works",
+    "children": [
+      {"page": "works-hobby", "path": "works_hobby.html", "label": "Hobby", "description": "Computer science"},
+      {"page": "works-professional", "path": "works_professional.html", "label": "Professional", "description": "Mechanical design"},
+      {"page": "works-academic", "path": "works_academic.html", "label": "Academic", "description": "Publications"}
+    ]
+  },
+  {"page": "certificates", "path": "certificates.html", "label": "Certificates"},
+  {"page": "awards", "path": "awards.html", "label": "Awards"},
+  {"page": "about", "path": "about_me.html", "label": "About"},
+  {"page": "blog", "path": "blog.html", "label": "Blog"}
+] %}
